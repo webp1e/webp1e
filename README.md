@@ -81,8 +81,7 @@
 
 - drweb.ru        - отправил три своих разбора им на почту
 
-- webrat-decompilation-deobfuscation - прорыв в изучении webrat, скорее всего до данного места не доходил ни один человек...
-
+- webrat-decompilation-deobfuscation - неполная версия разбора webrat
 - rps420rat-decompile - декомпилированная версия rps420 rat с сайта blackhat russia
 
 - catcrypt-v1-dpr-deobf - разбор шифрации locker вируса catcrypt v1
