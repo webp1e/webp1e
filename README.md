@@ -10,34 +10,6 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=28&pause=1000&color=00FF99&center=true&vCenter=true&width=900&lines=SECURITY+ENGINEER;PENTEST+%7C+OSINT+%7C+INFRA-AUDIT;NETWORK+EXPLOITATION+SPECIALIST;UN-SEC+MEMBER;REVERSE-ENGINEER" />
 
-| Время | Язык/среда | Знания | Библиотеки/программы/дистрибутивы |
-|-------|------------|--------|-----------------------------------|
-| 1 год | Rustlang | Базовые знания с углублением в библиотеки | tokio, reqwest, tcpstream |
-| 2 года | Python | Базовые знания с углублением в библиотеки | flask, ipconnect, aiogram |
-| 2 года 8 месяцев | Bash | Базовые знания для автоматизации скриптов ||
-| 2 года и 8-9 месяцев | Linux | Знания среднего уровня | debian, arch, mint, kali, ubuntu, cachy os |
-| 1 месяц | JavaScript | Знания начального уровня(В ПРОГРЕССЕ) ||
-| 3 месяца | HTML | Знания начального уровня | Я знаю что это не язык а гипертекстовая разметка |
-
-
-## Умение работать с инструментами такими как
-- burp suite
-- nmap
-- wireshark
-- bettercap
-- metasploit
-- gdb
-- wpscan
-- sqlmap
-- nikto
-- ffuf ***(так же мною ранее была написана собственная базовая версия ffuf - fufl)***
-- whatweb
-- nuclei
-- wifite
-- jd-gui
-- strings
-- dig
-
 ## Области
 - OSINT (Open Source INTelligence)
 - Web security
